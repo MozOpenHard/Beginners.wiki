@@ -1,3 +1,4 @@
+# ※ [新しいページへ移転](http://is.gd/e4wIyV)
 # Welcome to the Beginners wiki!
 
 ## ◆ 目的
